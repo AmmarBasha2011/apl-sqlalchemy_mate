@@ -3,7 +3,7 @@
  "package": "sqlalchemy_mate",
  "version": "1.0.0",
  "title": "مكتبة sqlalchemy_mate للغة APL",
- "description": "مكتبة sqlalchemy_mate للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_mate.",
+ "description": "تسهيل عمليات CRUD في SQLAlchemy بأسماء عربية: الإدراج والحذف.",
  "entry": "sqlalchemy_mate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
